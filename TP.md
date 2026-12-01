@@ -32,12 +32,12 @@ permalink: /TP/
 **TP7** --- Détermination d'une constante de partage  
 <a href="/chimie_pcsi/tp/partage.pdf" download>énoncé</a> | <a href="/chimie_pcsi/tp/TP3_modele.tex" download>modèle CR latex</a> | <a href="/chimie_pcsi/tp/montecarlo_multi.py" download>script Monte Carlo</a> | <a href="https://drive.google.com/drive/folders/1DgqqEEVmbk5_iEF7cZCT9iae3K_qTfIr?usp=sharing" target="_blank" rel="noopener noreferrer"> dossier récupération comptes-rendus</a>  
 ---  
+**TP5bis** --- Dosage du chlorure d'ammonium (conductimétrie)  
+<a href="/chimie_pcsi/tp/nh4cl.pdf" download>énoncé</a> |  <a href="https://drive.google.com/drive/folders/1kg4mFr-_wJpwKkvxyCaUTPjSFpXCFrx2?usp=sharing" target="_blank" rel="noopener noreferrer"> dossier récupération comptes-rendus</a>  
+---   
 **TP6** --- Détermination d'une constante d'équilibre  
 <a href="/chimie_pcsi/tp/Complexe_feSCN.pdf" download>énoncé</a> | <a href="https://docs.google.com/document/d/1dcvvDTUwxA-SD4NQPtXconV90uOLlzZcPirD-ICSG4s/edit?usp=drive_link" download>document à rendre</a>  
 ---  
-**TP8** --- Dosage du chlorure d'ammonium (conductimétrie)  
-<a href="/chimie_pcsi/tp/nh4cl.pdf" download>énoncé</a> |  dossier récupération comptes-rendus  
----   
 **TP9** --- Conformité du Destop (pH-métrie)  
 <a href="/chimie_pcsi/tp/destop.pdf" download>énoncé</a> |  <a href="https://drive.google.com/drive/folders/1jGOu5pU4ApUPFmU5N-I6ntL4I-K9gi8m?usp=sharing" target="_blank" rel="noopener noreferrer"> dossier récupération comptes-rendus</a>  
 ---  
